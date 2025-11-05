@@ -1,0 +1,15 @@
+{
+  "name": "ai-starter-monorepo",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "install-all": "npm install --workspaces",
+    "dev": "concurrently \"npm:dev --workspace=server\" \"npm:dev --workspace=client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
